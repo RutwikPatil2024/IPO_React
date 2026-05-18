@@ -1,0 +1,71 @@
+{
+  "status": "success",
+  "data": [
+    {
+      "id": 1,
+      "company_name": "Nova Energy Ltd.",
+      "price_band": { "min": 145, "max": 152 },
+      "open_date": "2026-05-20",
+      "close_date": "2026-05-23",
+      "lot_size": 98,
+      "issue_size": "320 Cr",
+      "listing_exchange": "NSE, BSE",
+      "status": "upcoming"
+    },
+    {
+      "id": 2,
+      "company_name": "Bright Robotics",
+      "price_band": { "min": 320, "max": 340 },
+      "open_date": "2026-05-15",
+      "close_date": "2026-05-18",
+      "lot_size": 44,
+      "issue_size": "510 Cr",
+      "listing_exchange": "NSE",
+      "status": "open"
+    },
+    {
+      "id": 3,
+      "company_name": "Coastal Logistics",
+      "price_band": { "min": 88, "max": 92 },
+      "open_date": "2026-05-05",
+      "close_date": "2026-05-08",
+      "lot_size": 160,
+      "issue_size": "175 Cr",
+      "listing_exchange": "BSE",
+      "status": "closed"
+    },
+    {
+      "id": 4,
+      "company_name": "GreenLeaf Foods",
+      "price_band": { "min": 210, "max": 225 },
+      "open_date": "2026-05-22",
+      "close_date": "2026-05-25",
+      "lot_size": 66,
+      "issue_size": "440 Cr",
+      "listing_exchange": "NSE, BSE",
+      "status": "upcoming"
+    },
+    {
+      "id": 5,
+      "company_name": "Vertex Pharma",
+      "price_band": { "min": 480, "max": 510 },
+      "open_date": "2026-05-14",
+      "close_date": "2026-05-17",
+      "lot_size": 30,
+      "issue_size": "820 Cr",
+      "listing_exchange": "NSE",
+      "status": "open"
+    },
+    {
+      "id": 6,
+      "company_name": "Aqua Marine Ltd.",
+      "price_band": { "min": 175, "max": 185 },
+      "open_date": "2026-05-02",
+      "close_date": "2026-05-05",
+      "lot_size": 80,
+      "issue_size": "260 Cr",
+      "listing_exchange": "BSE",
+      "status": "closed"
+    }
+  ]
+}
