@@ -1,0 +1,63 @@
+.ipo-card {
+  background-color: white;
+  border: 1px solid #dde2eb;
+  border-radius: 6px;
+  padding: 16px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.ipo-card:hover {
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.card-header h3 {
+  font-size: 16px;
+  color: #1f3864;
+}
+
+.card-details {
+  list-style: none;
+}
+
+.card-details li {
+  padding: 4px 0;
+  font-size: 14px;
+  color: #444;
+}
+
+.card-details li span {
+  font-weight: bold;
+  color: #222;
+}
+
+.badge {
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.badge-upcoming {
+  background-color: #e6efff;
+  color: #1f4eaa;
+}
+
+.badge-open {
+  background-color: #e6f6ec;
+  color: #1f7a3b;
+}
+
+.badge-closed {
+  background-color: #f0f0f0;
+  color: #555;
+}
